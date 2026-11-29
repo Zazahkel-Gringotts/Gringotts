@@ -25,6 +25,15 @@ def norm(s):
     return d.replace("’", "'").replace("œ", "oe").replace("Œ", "oe").lower().strip()
 
 
+# Noms qui ne sont pas des objets : sorts de transmutation, catégories génériques de recettes (ambiguës, à résoudre à la main)
+GENERIC_NAMES = {"orbe", "parchemin", "champignon", "epice"}
+
+
+def not_an_item(name):
+    n = norm(name)
+    return n.startswith("transmutation") or n in GENERIC_NAMES
+
+
 def http(url, headers=None, data=None, timeout=120):
     req = urllib.request.Request(url, headers=headers or {}, data=data)
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -62,6 +71,11 @@ def seed_names():
         names.add(c["n"]); names.update(r[0] for r in c.get("r", []))
     for c in seed.get("ench", []):
         names.update(r[0] for r in c.get("r", []))
+    # Tables de montée 1-300 (LevelGuides.lua) : tous les composants doivent recevoir un id et un prix
+    lg = os.path.join(ROOT, "addon", "Gringotts", "LevelGuides.lua")
+    if os.path.exists(lg):
+        import re as _re
+        names.update(_re.findall(r'\{ "([^"]+)", \d+ \}', open(lg, encoding="utf-8").read()))
     # Guides de récolte (poissons, plats, cuirs, herbes) : leurs noms doivent aussi recevoir un id et un prix
     for g in ("peche", "depecage", "herbo"):
         d = load_json(os.path.join(ROOT, "src", f"guide-{g}.json"), {})
@@ -125,8 +139,16 @@ def main():
     miss = load_json(miss_path, {})
     for extra in ("ids-pc.json", "ids-manuel.json"):         # ids publiés par le PC (objets vus en jeu), puis corrections manuelles
         ids.update({k: int(v) for k, v in load_json(os.path.join(DATA, extra), {}).items()})
+    # Objets de métiers (composants, objets fabriqués, patrons ; extraits du client) : ids directs, sans recherche par nom.
+    # Seuls les objets présents à l'HV sont retenus (le plus petit id si un nom en a plusieurs).
+    for n, lst in load_json(os.path.join(DATA, "ids-metiers.json"), {}).items():
+        if n in ids or not lst:
+            continue
+        in_ah = [i for i in lst if i in mn]
+        if in_ah:                                   # hors HV : inutile (pas de prix), on garde Prices.lua compact
+            ids[n] = min(in_ah)
     now = int(time.time())
-    todo = [n for n in seed_names() if n not in ids and now - int(miss.get(n, 0)) > RETRY_MISS_S]
+    todo = [n for n in seed_names() if n not in ids and not not_an_item(n) and now - int(miss.get(n, 0)) > RETRY_MISS_S]
     found = errs = 0
     for n in todo:
         try:
