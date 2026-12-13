@@ -2,9 +2,9 @@ name: Prix de l'HV
 
 on:
   schedule:
-    # Toutes les heures de 6h07 à 18h07 UTC : le script ne travaille que s'il manque le relevé du dernier créneau (8h/12h/19h Paris).
-    # Un cron retardé par GitHub ne fait donc plus rater un créneau ; les passages inutiles durent ~10 s.
-    - cron: "7 6-18 * * *"
+    # GitHub retarde ou saute des déclenchements planifiés : on en prévoit 3 par heure, de 6h à 20h UTC.
+    # Le script ne travaille que s'il manque le relevé du dernier créneau (8h/12h/19h Paris) ; les passages inutiles durent ~10 s.
+    - cron: "3,23,43 6-20 * * *"
   workflow_dispatch:
 
 permissions:
