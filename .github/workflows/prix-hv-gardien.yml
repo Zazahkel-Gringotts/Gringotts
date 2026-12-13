@@ -1,0 +1,33 @@
+name: Prix de l'HV - gardien
+
+# Filet de sécurité : si le dernier relevé a plus de 4 h (entre 8h et 23h, heure de Paris),
+# on relance le workflow "Prix de l'HV". Il ne publie que s'il manque un créneau.
+on:
+  schedule:
+    - cron: "11,41 6-21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  garde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Relancer si le relevé est trop ancien
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          heure=$(TZ=Europe/Paris date +%H)
+          if [ "$heure" -lt 8 ] || [ "$heure" -ge 23 ]; then echo "Hors plage."; exit 0; fi
+          dernier=$(git log -1 --format=%ct -- data/Prices.lua)
+          age=$(( ($(date +%s) - dernier) / 3600 ))
+          echo "Dernier relevé il y a ${age} h."
+          if [ "$age" -ge 4 ]; then
+            gh workflow run prix-hv.yml --ref "${GITHUB_REF_NAME}"
+          fi
