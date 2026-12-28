@@ -1,0 +1,853 @@
+WFC1;1798441541;API;110
+P;Acide de larve;5090;;18512
+P;Acide sulfurique;14000;;249410
+P;Aciérite sauvage;89;;3355
+P;Agate mousse;1013;;1206
+P;Aigue-marine;1197;;7909
+P;Aile de busard;370;;3404
+P;Aile de busard grillée;430;;4457
+P;Aile de chauve-souris charnue;788;;12223
+P;Aile de chauve-souris croustillante;972;;12224
+P;Aileron de murloc;64;;1468
+P;Air élémentaire;15195;;7069
+P;Altérateur de vrai-argent;69994;;18631
+P;Anguille pierre-écaille;171;;13422
+P;Anti-venin;85;;6452
+P;Anti-venin efficace;197;;255715
+P;Anti-venin puissant;1075;;19440
+P;Ardeur de palourde géante;799;;6038
+P;Asticots;25;;6530
+P;Attracteur de poissons aquadynamique;550;;6533
+P;Aveuglette;2398;;8839
+P;Baies d’Hyjal;194;;249796
+P;Balle dure fabriquée;5;;8069
+P;Balle en cuir lourd;1866;;18662
+P;Balle gyroscopique en mithril;10;;10513
+P;Balle lourde fabriquée;4;;8068
+P;Balle légère fabriquée;1;;8067
+P;Balles perçantes en mithril;2;;10512
+P;Bandage en laine;28;;3530
+P;Bandage en lin;10;;1251
+P;Bandage en soie;200;;6450
+P;Bandage en tisse-mage;400;;8544
+P;Bandage en étoffe runique;500;;14529
+P;Bandage épais en laine;57;;3531
+P;Bandage épais en lin;20;;2581
+P;Bandage épais en soie;400;;6451
+P;Bandage épais en tisse-mage;600;;8545
+P;Bandage épais en étoffe runique;1184;;14530
+P;Bannière de faction;119;;279973
+P;Barracuda luisant cru;300;;13754
+P;Barracuda luisant cuit;468;;13927
+P;Barre d'acier;994;;3859
+P;Barre d'arcanite;223050;;12360
+P;Barre d'argent;970;;2842
+P;Barre d'azerothium;4055;;249726
+P;Barre d'or;1449;;3577
+P;Barre d'étain;297;;3576
+P;Barre de bronze;324;;2841
+P;Barre de cuivre;224;;2840
+P;Barre de fer;443;;3575
+P;Barre de légionite;358098;;251290
+P;Barre de mithril;1215;;3860
+P;Barre de sombrefer;37395;;11371
+P;Barre de thorium;1597;;12359
+P;Barre de thorium enchanté;12199;;12655
+P;Barre de thorium lourd;6550;;251291
+P;Barre de vrai-argent;1899;;6037
+P;Barre d’azerothium;4055;;249726
+P;Batterie en or;388;;10558
+P;Batterie rechargeable super sûre;49999;;260822
+P;Bauxite;470;;249425
+P;Beignet de crabe;136;;2683
+P;Bidule bourdonnant en bronze;421;;4375
+P;Biscuit de pain d'épice;198;;17197
+P;Bisque de tortue apaisante;376;;3729
+P;Bière au malt Rhapsody;170;;2894
+P;Bobine de fil grossier;14;;2320
+P;Bobine de fil raffiné;98;;2321
+P;Bobine de soie;619;;4291
+P;Bobine de soie lourde;1798;;8343
+P;Bois d'étoile;4399;;11291
+P;Bois simple;41;;4470
+P;Bombe SUR-T;7990;;260805
+P;Bombe de mana Ev-Lan;230000;;260818
+P;Bombe des arcanes;89900;;16040
+P;Bombe en bronze SUR-T;7907;;260797
+P;Bombe en cuivre SUR-T;3499;;260793
+P;Bombe en cuivre XL Ev-Lan;5500;;260795
+P;Bombe en sombrefer;17999;;16005
+P;Bombe explosive;890;;10562
+P;Bombe explosive VRÉ-clencheur;13500;;260809
+P;Bombe explosive en mithril;4000;;10514
+P;Bombe grossière en cuivre;60;;4360
+P;Bombe ténébreuse Ev-Lan;80087;;260817
+P;Bombe éclairante;7147;;4852
+P;Bonne vieille viande de brochepâle;190;;274976
+P;Bouche-noire huileux;699;;6358
+P;Bouchées à la chair de pinces;299;;263512
+P;Boucle en fer;184;;7071
+P;Boudin;44;;3220
+P;Boule de neige;7;;17202
+P;Boulettes fumées du désert;4021;;20452
+P;Bouteille de Dalaran noir;73;;2723
+P;Breuvage de détection de l’invisibilité inférieure;155;;3828
+P;Breuvage de détection des démons;500;;9233
+P;Breuvage de détection des morts-vivants;300;;9154
+P;Breuvage de marche sur l’eau;2510;;8827
+P;Breuvage de respiration aquatique;740;;5996
+P;Breuvage de respiration aquatique supérieure;862;;18294
+P;Breuvage de vision de rêve;679;;9197
+P;Breuvage d’œil de chat;898;;10592
+P;Brouet de rat;840;;5478
+P;Brouet de trotteur;160;;5477
+P;Bruscitt d'ours;2278;;250070
+P;Bruscitt d’ours;2278;;250070
+P;Caillou brut;4;;3239
+P;Caillou dense;954;;12643
+P;Caillou lourd;419;;3241
+P;Caisse en mithril;2566;;10561
+P;Calmar grillé;465;;13928
+P;Calmar hivernal cru;270;;13755
+P;Calot de glace;1046;;13467
+P;Carapace lourde de silithide;4000;;20501
+P;Carapace légère de silithide;2000;;20500
+P;Carburant de fusée des gobelins;1509;;9061
+P;Catalyseur léger;130;;2880
+P;Catalyseur puissant;1725;;3466
+P;Cataplasme excellent;132;;255718
+P;Cataplasme puissant;20000;;255719
+P;Cataplasme rusé;159;;255717
+P;Cataplasme simple;28;;255716
+P;Chair croustillante d'araignée;50;;1081
+P;Chair de clampant;88;;2674
+P;Chair de palourde;30;;5503
+P;Chair de palourde géante;659;;4655
+P;Chair de palourde piquante;60;;7974
+P;Chair de palourde relevée;69;;5504
+P;Chair de raptor;389;;12184
+P;Chair de ver des sables;4375;;20424
+P;Chair tendre de Furie;275;;5468
+P;Champignon fantôme;1920;;8845
+P;Champignon à pois rouges;6;;4605
+P;Chaperose;950;;249424
+P;Charbon;479;;3857
+P;Chardonnier;509;;2452
+P;Charge de sapeur gobelin;5643;;10646
+P;Charme de chance;2191;;5373
+P;Chili de crabe épicé;1751;;12216
+P;Chili de souffle de dragon;7249;;12217
+P;Chitine de silithide;1000;;20498
+P;Citrine;800;;3864
+P;Cloche SUR-T;2499;;260799
+P;Coeur de fauve;400;;10286
+P;Coeur de feu;7699;;7077
+P;Confiture patte-douce;1105;;267341
+P;Contact en argent;27;;4404
+P;Contrefiche en fer;1388;;4387
+P;Contrepoids en fer;1500;;6043
+P;Convertisseur d'arcanite délicat;264999;;16006
+P;Coque SUR-T;3498;;260804
+P;Courante-surprise;676;;18254
+P;Cris en bouteille;5193;;273131
+P;Cristal de nexus;370067;;20725
+P;Cristal de puissance bleu;788;;11184
+P;Cristal de puissance jaune;690;;11188
+P;Cristal de puissance rouge;769;;11186
+P;Cristal de puissance vert;850;;11185
+P;Cristal des arcanes;90299;;12363
+P;Crosse en bois;218;;4399
+P;Crosse lourde;2042;;4400
+P;Cruche d’hydromiel nain;1100;;2594
+P;Cuir d'ours de guerre;4844;;15419
+P;Cuir de chimère;1885;;15423
+P;Cuir de diablosaure;8998;;15417
+P;Cuir de sabre-de-givre;727;;15422
+P;Cuir enchanté;13799;;12810
+P;Cuir fin de kodo;980;;5082
+P;Cuir immaculé;208;;249427
+P;Cuir lourd;450;;4234
+P;Cuir léger;71;;2318
+P;Cuir moyen;135;;2319
+P;Cuir robuste;1317;;8170
+P;Cuir épais;437;;4304
+P;Cylindre damasquiné en mithril;13898;;9060
+P;Câble avec fusible;23558;;7191
+P;Côtelettes de lion épicées;500;;3727
+P;Côtelettes de raptor bouillantes;1109;;250073
+P;Côtes de loup épicées;400;;13851
+P;Côtes de porc aux herbes;307;;2685
+P;Côtes de porc séchées;32;;2687
+P;Côtes de sanglier;79;;2677
+P;Côtes de sanglier des rochers;12;;2886
+P;Côtes de sanglier à la bière;84;;2888
+P;Cœur de golem;5489;;273127
+P;Dard de scorpide;822;;5466
+P;Diamant d'Azeroth;11199;;12800
+P;Diamant noir;16;;11754
+P;Don d'Arthas;4908;;9088
+P;Dorépine;384;;3821
+P;Doulourante;69;;2453
+P;Dragonne en acier;70000;;6041
+P;Dynamite Ev-Lan;589;;6714
+P;Dynamite Ev-Lan II;2648;;18588
+P;Dynamite SUR-T;550;;260792
+P;Dynamite basique;59;;4358
+P;Dynamite dense;2840;;18641
+P;Dynamite futée SUR-T;14000;;260814
+P;Dynamite grossière;75;;4365
+P;Dynamite géante SUR-T;5199;;260798
+P;Dynamite puissante;407;;4378
+P;Dynamite solide;495;;10507
+P;Déclencheur instable;2785;;10560
+P;Décolorant;28;;2324
+P;Délice de déviant;822;;6657
+P;Délice de fantaileron;1019;;251525
+P;Délice de furie du loch;34;;6316
+P;Délice de sagerelle;395;;21217
+P;Délicieuses bouchées au raptor;219;;250079
+P;Délicieux steak de lion;419;;3728
+P;EZ-Thro Tru-Trigger;3455;;260808
+P;Eau de source;23;;159
+P;Eau de vie spéciale;75;;17196
+P;Eau élémentaire;797;;7070
+P;Eau-de-feu distillée;14475;;246948
+P;Ecaille chromatique brillante;8298;;12607
+P;Ecaille d'Onyxia;35737;;15410
+P;Ecaille de dragon bleu;582;;15415
+P;Ecaille de dragon noir;3988;;15416
+P;Ecaille de dragon rouge;13598;;15414
+P;Ecaille de dragon usée;499;;8165
+P;Ecaille de dragon vert;1206;;15412
+P;Ecaille de dragonnet noir;26;;7286
+P;Ecaille de dragonnet rouge;834;;7287
+P;Ecaille de dragonnet vert;919;;7392
+P;Ecaille de déviant;110;;6470
+P;Ecaille de déviant parfaite;6800;;6471
+P;Ecaille de naga;150;;7072
+P;Ecaille de scorpide;495;;8154
+P;Ecaille de scorpide épaisse;1864;;15408
+P;Ecaille de tortue;170;;8167
+P;Ecailles de murloc visqueuses;75;;5784
+P;Ecailles de murloc épaisses;499;;5785
+P;Effiloché de raptor préhistorique;1359;;250075
+P;Eglantine;52;;2450
+P;Elixir d'Agilité;859;;8949
+P;Elixir d'Agilité inférieur;852;;3390
+P;Elixir d'Agilité mineure;1419;;2457
+P;Elixir d'Agilité supérieure;1599;;9187
+P;Elixir d'Intelligence supérieure;3247;;9179
+P;Elixir de Force de brute;12075;;13453
+P;Elixir de Puissance de l'ombre;4995;;9264
+P;Elixir de Puissance du givre;4190;;17708
+P;Elixir de Robustesse mineure;100;;2458
+P;Elixir de Sagesse;100;;3383
+P;Elixir de Taille de géant;1440;;6662
+P;Elixir de défense mineure;6;;5997
+P;Elixir de la Mangouste;4250;;13452
+P;Elixir des Sages;5600;;13447
+P;Elixir des arcanes;3322;;9155
+P;Elixir des arcanes supérieur;9115;;13454
+P;Emballage Ev-Lan;4748;;260794
+P;Emmental d'Alterac;239;;8932
+P;Enclume;2284;;279988
+P;Encre d'ingénieur;2525;;10647
+P;Enorme glande à venin;1510;;19441
+P;Eperons en mithril;250;;7969
+P;Epices apaisantes;192;;3713
+P;Epices douces;6;;2678
+P;Epices fortes;41;;2692
+P;Epices spéciales;79;;17194
+P;Essence astrale inférieure;1179;;10998
+P;Essence astrale supérieure;3898;;11082
+P;Essence d'air;3455;;7082
+P;Essence d'eau;32942;;7080
+P;Essence de feu;6400;;7078
+P;Essence de magie inférieure;221;;10938
+P;Essence de magie supérieure;541;;10939
+P;Essence de non-mort;5999;;12808
+P;Essence de terre;13200;;7076
+P;Essence de vie;53499;;12803
+P;Essence du néant inférieure;6363;;11174
+P;Essence du néant supérieure;18800;;11175
+P;Essence d’anarchie;6500;;273129
+P;Essence malléable de la nature;710000;;274030
+P;Essence mystique inférieure;738;;11134
+P;Essence mystique supérieure;1876;;11135
+P;Essence éternelle inférieure;11196;;16202
+P;Essence éternelle supérieure;31978;;16203
+P;Etoffe de laine;142;;2592
+P;Etoffe de lin;39;;2589
+P;Etoffe de soie;185;;4306
+P;Etoffe de tisse-mage;367;;4338
+P;Etoffe lunaire;350550;;14342
+P;Etoffe runique;488;;14047
+P;Etouffante;265;;3820
+P;Fantaileron;1265;;251524
+P;Farine simple;254;;10284
+P;Fermenteur;895;;279970
+P;Feu d'artifice "Explosion serpentine";2682;;19026
+P;Feu élémentaire;1988;;7068
+P;Feuillargent;10;;765
+P;Feuillerêve;3995;;13463
+P;Fibre d'aurore;1669;;11040
+P;Figurine démoniaque;19949;;16583
+P;Fil runique;4354;;14341
+P;Filet de furie;429;;5476
+P;Filet de rouget;24;;13930
+P;Fiole de cristal;478;;8925
+P;Fiole imprégnée;5397;;18256
+P;Fiole plombée;46;;3372
+P;Fiole vide;8;;3371
+P;Flacon de grand mojo;517;;8152
+P;Flacon de justesse naturelle;323597;;274273
+P;Flacon de mojo;250;;8151
+P;Flacon de pouvoir suprême;148197;;13512
+P;Flacon de précision naturelle;325000;;274275
+P;Flacon de pétrification;91994;;13506
+P;Flacon de rapidité naturelle;482019;;274276
+P;Flacon de résistance chromatique;98801;;13513
+P;Flacon de sagesse distillée;159990;;13511
+P;Flacon des Titans;140000;;13510
+P;Flacon d’agression naturelle;455599;;274274
+P;Flanchet au poivre;1399;;250069
+P;Flasque d'huile;24;;814
+P;Fleur de feu;917;;4625
+P;Fleur de peste;1257;;13466
+P;Flèche plumevive;419;;274387
+P;Flèche rasoir;2;;3030
+P;Flétan épineux;6090;;8957
+P;Flétan épineux cru;192;;8959
+P;Foie de Broche-tripes;160;;723
+P;Fonderie en fusion;18582;;279952
+P;Forge arcanique;196600;;279987
+P;Forge magistrale;21567;;279955
+P;Four en fer;2989;;279982
+P;Frappé calcifié;610;;249874
+P;Frappé gélatineux;148;;249872
+P;Frappé pernicieux;1040;;249876
+P;Frappé venimeux;375;;249871
+P;Frappé épicé;7310;;249875
+P;Frppl mrrggl;500;;249873
+P;Furie du loch crue;4;;6317
+P;Fusée bleue;499;;9312
+P;Fusée rouge;592;;9318
+P;Fusée verte;399;;9313
+P;Gangrecristal;228900;;248819
+P;Gangrecuir;4898;;248825
+P;Gangrepeau;19799;;248824
+P;Gangrétoffe;8110;;14256
+P;Garrot chirurgical;1880;;255722
+P;Garrot en cuir;1698;;255721
+P;Garrot en laine;90;;255720
+P;Glande à venin enflée;1599;;255645
+P;Globe d'eau;402;;7079
+P;Gombo de crocilisque;110;;3664
+P;Goujon brillant;38;;6290
+P;Goujon brillant cru;73;;6291
+P;Goulash des Carmines;200;;1082
+P;Graine d'érable;260;;17034
+P;Graine de strangleronce;543;;17035
+P;Grand barracuda cru;2389;;13893
+P;Grand croc;130;;5637
+P;Grand éclat brillant;20406;;14344
+P;Grande bombe en bronze;500;;4380
+P;Grande bombe en cuivre;175;;4370
+P;Grande bombe en fer;1600;;4394
+P;Grande charge d'hydroglycérine;2799;;4398
+P;Grande glande à venin;185;;1288
+P;Grande opale;7394;;12799
+P;Grande sagerelle crue;325;;21153
+P;Granule de magie;10;;247786
+P;Grenade Ev-Lan;3742;;260803
+P;Grenade en fer;511;;4390
+P;Grenade en thorium;7998;;15993
+P;Grenade en thorium Ev-Lan;37492;;260816
+P;Grenade non sanctifiée;37419;;284869
+P;Griffe aiguisée;70;;5635
+P;Groin de Broche-tripes;30;;731
+P;Gromsang;3599;;8846
+P;Gros éclat irradiant;9984;;11178
+P;Gros éclat luminescent;2537;;11139
+P;Gros éclat scintillant;5475;;11084
+P;Gyrochronatome;780;;4389
+P;Hachis de chauve-souris;2059;;250067
+P;Hantefeuille;20139;;248823
+P;Hivernale;1998;;3819
+P;Homard Pince-noire;1476;;13888
+P;Huile d'immolation;1698;;8956
+P;Huile de bouche-noire;1714;;6370
+P;Huile de feu;176;;6371
+P;Huile de pierre-écaille;149;;13423
+P;Huile des ténèbres;2554;;3824
+P;Huile glaciale;2366;;3829
+P;Ichor d'araignée;17;;3174
+P;Ichor de non-mort;399;;7972
+P;Index de liche;5498;;273125
+P;Isoressort de golem;71;;255007
+P;Jade;1669;;1529
+P;Jardin de pierres;1255;;279948
+P;Jaune-queue tacheté;191;;6887
+P;Jaune-queue tacheté cru;80;;4603
+P;Jus de baie lunaire;400;;1645
+P;Jus de melon;87;;1205
+P;Kit de feu de camp basique;70;;279981
+P;Kit de feu de camp de compagnon;4847;;279961
+P;Kit de feu de camp de spécialiste;138246;;279974
+P;Kit de moissonneur compact;7548;;4391
+P;Kébab d'araignée kaldorei;64;;5472
+P;Kébab de loup assaisonné;111;;1017
+P;Laboratoire de médecin de peste;3493;;279951
+P;Laboratoire d’alchimie;16567;;279990
+P;Lait de poule;100;;17198
+P;Lait glacé;20;;1179
+P;Languette SUR-T;5229;;260784
+P;Lanières de cuir déchirées;19;;2934
+P;Larmes d'Arthas;1037;;8836
+P;Le Mastoc;4350;;10586
+P;Leurre;2175;;4366
+P;Leurre ouvragé;28000;;16023
+P;Leurre perfectionné;5528;;4392
+P;Lichen à volants;10400;;249399
+P;Linguines aux palourdes;750;;250081
+P;Longue plume de queue;302;;5116
+P;Longue plume élégante;1800;;4589
+P;Lotus mortifère;9500;;248822
+P;Lotus noir;59821;;13468
+P;Lotus pourpre;1249;;8831
+P;Lunette basique;125;;4405
+P;Lunette de précision;3687;;4407
+P;Lunette de sniper;19998;;10548
+P;Lunette mortelle;10999;;10546
+P;Lunette standard;600;;4406
+P;Lunettes d’ultra-précision SUR-T;447250;;279272
+P;Luth enchanté;392;;279976
+P;Lutjan de nagefeu;100;;6359
+P;Lutjan nagenuit cru;347;;13759
+P;Lutjan à longue mâchoire;28;;4592
+P;Lutjan à longue mâchoire cru;8;;6289
+P;Machine à coudre;18550;;279945
+P;Mage royal;22;;785
+P;Magnétite;250;;279960
+P;Malachite;28;;774
+P;Maquereau ombré;41;;787
+P;Maquereau ombré cru;30;;6303
+P;Meule à aiguiser;594;;279944
+P;Mine gobeline;2480;;4395
+P;Minerai d'argent;1110;;2775
+P;Minerai d'or;1375;;2776
+P;Minerai d'étain;286;;2771
+P;Minerai de cuivre;209;;2770
+P;Minerai de fer;400;;2772
+P;Minerai de mithril;1050;;3858
+P;Minerai de sombrefer;4390;;11370
+P;Minerai de thorium;1413;;10620
+P;Minerai de thorium lourd;4986;;248815
+P;Minerai de vrai-argent;1780;;7911
+P;Mini-burgers de cerf savoureux;750;;250065
+P;Modulateur en cuivre;687;;4363
+P;Mojo puissant;5400;;12804
+P;Morceau de viande de sanglier;60;;769
+P;Morue rochécaille;16;;4594
+P;Morue rochécaille crue;38;;6362
+P;Moteur de la non-mort;5190;;273130
+P;Moustache de Khadgar;201;;3358
+P;Mouton de sécurité;4987;;260800
+P;Mouton explosif;1054;;4384
+P;Munitions de frappe rapide;443;;274388
+P;Mèche ignifugée Ev-Lan;799;;260801
+P;Mérou de Sombrivage;500;;12238
+P;Métier à tisser;17514;;279959
+P;Nectar sucré;100;;1708
+P;Noyau de terre;400;;7075
+P;Obus Ev-Lan;20088;;260815
+P;Obus en thorium;29;;15997
+P;Oeil de murloc;117;;730
+P;Oeil de tigre;269;;818
+P;Oeil ténébreux;337;;1210
+P;Oeuf de raptor;154;;3685
+P;Oeuf géant;152;;12207
+P;Oeufs aux herbes;50;;6888
+P;Omelette au goût étrange;150;;3665
+P;Omelette de petit déjeuner;398;;250080
+P;Omelette monstrueuse;332;;12218
+P;Orbe de piété;24050;;12811
+P;Pacifique;11;;2447
+P;Pain de saumon;1105;;13935
+P;Palourdes bouillies;32;;5525
+P;Palourdes gobelines;100;;5527
+P;Papier de verre;948;;249432
+P;Parchemin d'Intelligence IV;1529;;10308
+P;Parchemin de Force II;1088;;2289
+P;Parchemin de Protection;79;;3013
+P;Parchemin vierge;2311;;10648
+P;Passe-partout en arcanite;89593;;15872
+P;Passe-partout en argent;51;;15869
+P;Passe-partout en or;310;;15870
+P;Passe-partout en vrai-argent;1200;;15871
+P;Patte d'araignée fondante;40;;2251
+P;Paupiette de raptor;2888;;250076
+P;Peau de félin des ombres;249;;7428
+P;Peau de loup épaisse;1000;;8368
+P;Peau de raptor;214;;4461
+P;Peau immaculée;250;;249428
+P;Peau lourde;1100;;4235
+P;Peau lourde traitée;1466;;4236
+P;Peau légère;98;;783
+P;Peau légère traitée;208;;4231
+P;Peau moyenne;1280;;4232
+P;Peau moyenne traitée;1449;;4233
+P;Peau robuste;518;;8171
+P;Peau robuste traitée;49998;;15407
+P;Peau épaisse;587;;8169
+P;Peau épaisse traitée;1099;;8172
+P;Pechblende;1144;;249426
+P;Perle bleue;4500;;4611
+P;Perle dorée;11798;;13926
+P;Perle iridescente;750;;5500
+P;Perle noire;1079;;7971
+P;Petit oeuf;100;;6889
+P;Petit sac de flammes;10000;;4402
+P;Petit éclat brillant;7035;;14343
+P;Petit éclat irradiant;10232;;11177
+P;Petit éclat luminescent;977;;11138
+P;Petit éclat scintillant;469;;10978
+P;Petit œuf;100;;6889
+P;Petite bombe en bronze;400;;4374
+P;Petite charge d'hydroglycérine;160;;4367
+P;Petite glande à venin;87;;1475
+P;Petite patte d'araignée;9;;5465
+P;Petite perle satinée;210;;5498
+P;Pierre brute;9;;2835
+P;Pierre de gardien;42900;;12809
+P;Pierre de lune inférieure;644;;1705
+P;Pierre dense;680;;12365
+P;Pierre grossière;121;;2836
+P;Pierre lourde;344;;2838
+P;Pierre solide;198;;7912
+P;Pierre à aiguiser brute;14;;2862
+P;Pierre à aiguiser dense;900;;12404
+P;Pierre à aiguiser grossière;235;;2863
+P;Pierre à aiguiser lourde;407;;2871
+P;Pierre à aiguiser solide;320;;7964
+P;Pierre à aiguiser élémentaire;46000;;18262
+P;Pince de clampant;109;;2675
+P;Pince de crabe farcie;150;;2682
+P;Plumacier;102;;15420
+P;Plume légère;360;;17056
+P;Plume noire;100;;8168
+P;Poignée de boulons en cuivre;244;;4359
+P;Poil de gorille grossier;608;;4096
+P;Pointe de bouclier en fer;2695;;6042
+P;Pointe de bouclier en mithril;11494;;7967
+P;Pointe de bouclier en thorium;64786;;12645
+P;Poisson cuirassé;300;;286152
+P;Poisson cuirassé cru;70;;13890
+P;Poisson déviant;999;;6522
+P;Poisson-chat moustachu;13;;4593
+P;Poisson-chat moustachu cru;15;;6308
+P;Poitrine d'ours;1314;;250074
+P;Poitrine d’ours;1314;;250074
+P;Pomme rouge brillante;3;;4536
+P;Porte-créature compact;43000;;260807
+P;Potion d'Invisibilité inférieure;611;;3823
+P;Potion d'invisibilité;3500;;9172
+P;Potion d'invulnérabilité limitée;7179;;3387
+P;Potion de Bouclier de pierre inférieure;3079;;4623
+P;Potion de Bouclier de pierre supérieure;2857;;13455
+P;Potion de Grande rage;300;;5633
+P;Potion de Nage rapide;690;;6372
+P;Potion de Protection contre le Feu supérieure;6644;;13457
+P;Potion de Rage;110;;5631
+P;Potion de Rapidité;730;;2459
+P;Potion de bouclier de pierre inférieure;3079;;4623
+P;Potion de brume caustique;6798;;250951
+P;Potion de feu draconique;5959;;250953
+P;Potion de frénésie;1217;;250940
+P;Potion de frénésie excellente;16050;;250942
+P;Potion de frénésie inférieure;459;;250939
+P;Potion de frénésie majeure;8983;;250943
+P;Potion de frénésie mineure;185;;250938
+P;Potion de frénésie supérieure;4597;;250941
+P;Potion de libre action;3675;;5634
+P;Potion de mana;149;;3827
+P;Potion de mana excellente;2899;;13443
+P;Potion de mana inférieure;42;;3385
+P;Potion de mana majeure;9484;;13444
+P;Potion de mana mineure;65;;2455
+P;Potion de mana supérieure;200;;6149
+P;Potion de protection contre l'Ombre;900;;6048
+P;Potion de protection contre l'Ombre supérieure;7284;;13459
+P;Potion de protection contre la Nature;300;;6052
+P;Potion de protection contre la Nature supérieure;18700;;13458
+P;Potion de protection contre le Feu;5989;;6049
+P;Potion de protection contre le Feu supérieure;6644;;13457
+P;Potion de protection contre le Givre;1910;;6050
+P;Potion de protection contre le Givre supérieure;3400;;13456
+P;Potion de protection contre le Sacré;62;;6051
+P;Potion de protection contre les Arcanes supérieure;7600;;13461
+P;Potion de purge d’élémentaires;8986;;250954
+P;Potion de rage puissante;8788;;13442
+P;Potion de rapidité;730;;2459
+P;Potion de régénération majeure;14787;;18253
+P;Potion de régénération mineure;70;;2456
+P;Potion de résistance à la magie;1347;;9036
+P;Potion de résistance à la magie mineure;129;;3384
+P;Potion de sang envenimé;18940;;250950
+P;Potion de sauvageonne;1699;;9144
+P;Potion de sens de prédateur;1448;;250327
+P;Potion de soigneur;1784;;250946
+P;Potion de soigneur excellente;2320;;250948
+P;Potion de soigneur inférieure;70;;250945
+P;Potion de soigneur majeure;6060;;250949
+P;Potion de soigneur mineure;28;;250944
+P;Potion de soigneur supérieure;66;;250947
+P;Potion de soins;116;;929
+P;Potion de soins décolorée;260;;247240
+P;Potion de soins excellente;322;;3928
+P;Potion de soins excellente décolorée;2089;;247242
+P;Potion de soins inférieure;25;;858
+P;Potion de soins inférieure décolorée;44;;247239
+P;Potion de soins majeure;3294;;13446
+P;Potion de soins majeure décolorée;2600;;241650
+P;Potion de soins mineure;5;;118
+P;Potion de soins mineure décolorée;488;;4596
+P;Potion de soins supérieure;375;;1710
+P;Potion de soins supérieure décolorée;442;;247241
+P;Potion de sommeil sans rêve;700;;12190
+P;Potion de tueur de bêtes;3797;;250955
+P;Potion de tueur de démons;7090;;9224
+P;Potion d’explosion de sorts;895;;250934
+P;Potion d’explosion de sorts excellente;5099;;250936
+P;Potion d’explosion de sorts inférieure;146;;250933
+P;Potion d’explosion de sorts majeure;9994;;250937
+P;Potion d’explosion de sorts mineure;78;;250932
+P;Potion d’explosion de sorts supérieure;3389;;250935
+P;Poudre d'explosion basique;28;;4357
+P;Poudre d'explosion dense;1764;;15992
+P;Poudre d'explosion grossière;114;;4364
+P;Poudre d'explosion majeure;443;;4377
+P;Poudre d'illusion;3130;;16204
+P;Poudre noire solide;584;;10505
+P;Poussière d'âme;519;;11083
+P;Poussière de rêve;2690;;11176
+P;Poussière de vision;759;;11137
+P;Poussière étrange;299;;10940
+P;Puissante charge d'hydroglycérine;20000;;18594
+P;Puits de mana;245;;279956
+P;Pyrite;6389;;249391
+P;Pâlerette;344;;3818
+P;Pédale en forme de sabot;17400;;269902
+P;Queue de lézard croquante;319;;5479
+P;Queue de lézard-tonnerre;234;;5470
+P;Racine de Courante;230;;18255
+P;Ragoût de homard;1100;;13933
+P;Ragoût de la jungle;575;;12212
+P;Ragoût de la marche de l'Ouest;211;;733
+P;Ragoût de tortue savoureux;1411;;250068
+P;Ragoût mystère;403;;12214
+P;Ragoût épais de crocilisque;599;;20074
+P;Ragoût épais de kodo;988;;12215
+P;Rat fouisseur;401;;5051
+P;Rembourrage antidérapant SUR-T;3593;;260796
+P;Renfort d'armure lourd;1137;;4265
+P;Renfort d'armure léger;15;;2304
+P;Renfort d'armure moyen;616;;2313
+P;Renfort d'armure robuste;7200;;15564
+P;Renfort d'armure épais;2749;;8173
+P;Renfort d’armure en cuir fauve;165098;;279258
+P;Renfort d’armure lourd mystique;815;;252452
+P;Renfort d’armure lourd énergique;4589;;252453
+P;Renfort d’armure moyen mystique;1598;;252436
+P;Renfort d’armure moyen énergique;1736;;252437
+P;Renfort d’armure robuste mystique;80997;;252487
+P;Renfort d’armure robuste énergique;70599;;252488
+P;Renfort d’armure épais mystique;6125;;252462
+P;Renfort d’armure épais énergique;6255;;252463
+P;Rhum explosif;1041;;9260
+P;Robot réparateur;2707;;279949
+P;Robot vendeur de composants;300;;279950
+P;Rouage en thorium;7351;;15994
+P;Rouet;5974;;279943
+P;Rouget cru;25;;13758
+P;Rouleau d'étoffe de laine;567;;2997
+P;Rouleau d'étoffe de soie;860;;4305
+P;Rouleau d'étoffe en lin;50;;2996
+P;Rouleau d'étoffe runique;2793;;14048
+P;Rouleau de tisse-mage;2121;;4339
+P;Rubis étoilé;5473;;7910
+P;Rune ténébreuse;20068;;20520
+P;Râtelier de tannage;1215;;279941
+P;Récupérateur arcanique;11499;;279985
+P;Rôti de raptor;380;;12210
+P;Sagerelle crue;589;;21071
+P;Sagerelle fumée;660;;21072
+P;Sang de la montagne;6794;;11382
+P;Sang-royal;102;;3356
+P;Sansam doré;1769;;13464
+P;Saphir bleu;93399;;12361
+P;Saucisse d'araignée;898;;17222
+P;Sauge démoniaque;20329;;248821
+P;Sauge-argent des montagnes;483;;13465
+P;Saumon Blanchécaille cru;1290;;13889
+P;Saumon blanchécaille cru;1290;;13889
+P;Saumon solécaille cru;430;;13760
+P;Saumon solécaille poché;408;;13932
+P;Sauvageonne;286;;8153
+P;Sel;56;;4289
+P;Sel de Fonderoc;274;;8150
+P;Sel de Fonderoc raffiné;84900;;15409
+P;Serre cruelle;526;;8146
+P;Silex à aiguiser brut;7;;3470
+P;Silex à aiguiser dense;3689;;12644
+P;Silex à aiguiser grossier;329;;3478
+P;Silex à aiguiser lourd;1095;;3486
+P;Silex à aiguiser solide;1190;;7966
+P;Soie d'araignée;999;;3182
+P;Soie d'araignée toilacier;9300;;14227
+P;Soie d'araignée épaisse;750;;4337
+P;Soie des ténèbres;998;;10285
+P;Soleillette;1022;;8838
+P;Souffle de vent;1381;;7081
+P;Soufflé de Mur-Céleste;349;;263509
+P;Soupe aux ailerons de murloc;125;;3663
+P;Soupe de lutjan nagenuit;441;;13931
+P;Soupe de palourdes;100;;5526
+P;Soupe de palourdes d'Undermine;171;;16766
+P;Soupe de rosée matinale;455;;8766
+P;Steak de barracuda;1877;;13934
+P;Steak de cerf fumant;1950;;250071
+P;Steak de coyote;675;;2684
+P;Steak de crocilisque;592;;3662
+P;Steak de frappe rapide;3091;;250072
+P;Steak de grand ours;595;;3726
+P;Steak de loup;159;;1015
+P;Steak de loup tendre;395;;18045
+P;Stranglevigne;313;;249274
+P;Structure en bronze;928;;4382
+P;Surprise du scorpide;297;;5473
+P;Sérum anti-venin supérieur;66;;6453
+P;Teinture bleue;56;;6260
+P;Teinture céruléenne;22779;;249409
+P;Teinture fantôme;3848;;9210
+P;Teinture jaune;279;;4341
+P;Teinture magenta;2105;;249430
+P;Teinture noire;900;;2325
+P;Teinture orange;900;;6261
+P;Teinture pourpre;2404;;4342
+P;Teinture rose;2298;;10290
+P;Teinture rouge;51;;2604
+P;Teinture verte;88;;2605
+P;Teinture viridienne;1672;;249431
+P;Tente du camp;438;;279978
+P;Terre élémentaire;15946;;7067
+P;Terrestrine;25;;2449
+P;Thon arc-en-ciel;28;;5095
+P;Thon arc-en-ciel cru;8;;6361
+P;Thunder Ale;195;;2686
+P;Thé aux racines;969;;249867
+P;Thé de chardon;487;;7676
+P;Thé de dorépine;107;;10841
+P;Thé de sérénité;400;;249865
+P;Thé de triage;739;;249868
+P;Thé des sages;1646;;249870
+P;Thé du soleil;1815;;249869
+P;Thé royal;215;;249866
+P;Tombeline;519;;3369
+P;Torbernite;17086;;248820
+P;Tourte au foie de Broche-tripes;88;;724
+P;Tourte d'araignée fondante;250;;3666
+P;Tourte surprise;448;;12213
+P;Tripes de sanglier;18;;3172
+P;Trousse de premiers soins;159;;279968
+P;Trousse de réparation mécanique;2050;;11590
+P;Truite tête-mithril;205;;8364
+P;Truite tête-mithril crue;475;;8365
+P;Tube SUR-T;8200;;260813
+P;Tube en bronze;510;;4371
+P;Tube en cuivre;166;;4361
+P;Tube en mithril;2598;;10559
+P;Tube en thorium;10000;;16000
+P;Venaison dégraissée;387;;5480
+P;Viande d'araignée blanche;264;;12205
+P;Viande d'ours;29;;3173
+P;Viande d'ours fumée;70;;6890
+P;Viande de cerf;389;;5471
+P;Viande de condor coriace;1500;;1080
+P;Viande de coyote;845;;2673
+P;Viande de crabe tendre;785;;12206
+P;Viande de crocilisque;390;;2924
+P;Viande de crocilisque tendre;97;;3667
+P;Viande de grand ours;850;;3730
+P;Viande de kodo;500;;5467
+P;Viande de kodo rôtie;300;;5474
+P;Viande de kodo épaisse;697;;12204
+P;Viande de lion;169;;3731
+P;Viande de loup grillée;75;;2679
+P;Viande de loup maigre;75;;2672
+P;Viande de loup rouge;359;;12203
+P;Viande de loup tendre;250;;12208
+P;Viande de loup épicée;105;;2680
+P;Viande de sanglier rôtie;29;;2681
+P;Viande de tigre;1123;;12202
+P;Viande de tortue;331;;3712
+P;Viande de trotteur;221;;5469
+P;Viande filandreuse de vautour;56;;729
+P;Viande mystère;350;;12037
+P;Vietérule;164;;3357
+P;Vitriol noir;4997;;9262
+P;Écaille de dragon noir;3988;;15416
+P;Écaille de déviant;110;;6470
+P;Écaille de tortue;170;;8167
+P;Écaille immaculée;22892;;249429
+P;Élixir de Force;1135;;250349
+P;Élixir de Force mineure;140;;2454
+P;Élixir de Force supérieure;5499;;9206
+P;Élixir de défense;738;;8951
+P;Élixir de défense inférieure;799;;3389
+P;Élixir de défense supérieure;1977;;13445
+P;Élixir de force d’ogre;289;;3391
+P;Élixir de férocité;9770;;250350
+P;Élixir de la baleine;13530;;250348
+P;Élixir de la chouette;12999;;250337
+P;Élixir de la phalange;6850;;250329
+P;Élixir de puissance de la nature;8750;;250343
+P;Élixir de puissance du feu;550;;6373
+P;Élixir de puissance sacrée;4319;;21546
+P;Élixir de robustesse;2063;;250334
+P;Élixir de robustesse inférieure;726;;3825
+P;Élixir de robustesse supérieure;3999;;250335
+P;Élixir de ruse;18300;;250328
+P;Élixir de régénération maudite;11700;;250336
+P;Élixir de sang de Troll;521;;3826
+P;Élixir de sang de Troll inférieur;218;;3388
+P;Élixir de sang de Troll mineur;135;;3382
+P;Élixir des arcanes inférieur;900;;250342
+P;Élixir des arcanes mineur;79;;247754
+P;Élixir des clercs;7999;;250332
+P;Élixir des clercs inférieur;957;;250331
+P;Élixir des clercs mineur;341;;250330
+P;Élixir des clercs supérieur;4376;;250333
+P;Élixir des sages;17140;;250338
+P;Élixir du grizzly;11460;;250351
+P;Élixir d’Esprit;1698;;250346
+P;Élixir d’Esprit inférieur;992;;250345
+P;Élixir d’Esprit mineur;295;;250344
+P;Élixir d’Esprit supérieur;3495;;250347
+P;Élixir d’Intelligence;1049;;250354
+P;Élixir d’Intelligence inférieure;1549;;250353
+P;Élixir magesang inférieur;640;;250340
+P;Élixir magesang mineur;195;;250339
+P;Élixir magesang supérieur;7488;;250341
+P;Émincé de raptor aux deux épices;941;;250077
+P;Énorme émeraude;11079;;12364
+P;Épices apaisantes;192;;3713
+P;Épices douces;6;;2678
+P;Épices fortes;41;;2692
+P;Établi d’anarchiste;14895;;279989
+P;Étincelle d’invention;5289;;273128
+P;Étude des toxines;1054;;279940
+P;Œuf de raptor;154;;3685
+P;Œuf géant;152;;12207
+P;Œufs aux herbes;50;;6888
+P;Œufs brouillés géants;679;;250078
