@@ -127,10 +127,13 @@ def main():
     body = http(f"{API}/data/wow/ruleset/1/auctions/{ah}/commodities?namespace=dynamic-forever-eu&locale=fr_FR",
                 {"Authorization": "Bearer " + tok}, timeout=300)
     mn = {}
+    qty, nauc = {}, {}                              # quantité totale en vente et nombre d'annonces, par objet (profondeur du marché)
     for a in json.loads(body).get("auctions", []):
         i, p = int(a["item"]["id"]), int(a["unit_price"])
         if i not in mn or p < mn[i]:
             mn[i] = p
+        qty[i] = qty.get(i, 0) + int(a.get("quantity") or 1)
+        nauc[i] = nauc.get(i, 0) + 1
     print(f"HV {ah} : {len(mn)} objets en vente.")
 
     # Identifiants : fichiers du repo + recherche par nom des objets inconnus (insensible aux accents)
@@ -170,7 +173,8 @@ def main():
     save_json(miss_path, {k: v for k, v in miss.items() if k not in ids})
 
     # Prix : un par objet connu présent à l'HV
-    lines = [f"P;{n};{mn[i]};;{i}" for n, i in sorted(ids.items()) if i in mn]
+    # Champs : P;nom;prix;;id;quantité en vente;nombre d'annonces (les lecteurs existants ne lisent que les 5 premiers)
+    lines = [f"P;{n};{mn[i]};;{i};{qty.get(i, 0)};{nauc.get(i, 0)}" for n, i in sorted(ids.items()) if i in mn]
     if not lines:
         print("Aucun objet connu n'a d'annonce à l'HV.", file=sys.stderr)
         return 1
