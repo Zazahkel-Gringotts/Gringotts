@@ -90,6 +90,19 @@ def seed_names():
     return sorted(n for n in names if n)
 
 
+RECIPE_PREFIXES = ("Patron", "Plans", "Recette", "Formule", "Schéma", "Schema", "Technique", "Manuel")
+
+
+def recipe_item_ids():
+    """Identifiants des patrons de recettes (objets « Recette : … », « Patron : … », « Plans : … », « Formule : … », « Schéma : … »)."""
+    out = set()
+    for n, lst in load_json(os.path.join(DATA, "ids-metiers.json"), {}).items():
+        n = n.replace("\u00a0", " ").replace("\u202f", " ")          # les noms français ont une espace insécable avant « : »
+        if " : " in n and n.split(" : ")[0].strip() in RECIPE_PREFIXES:
+            out.update(int(i) for i in lst)
+    return out
+
+
 def search_ids(tok, name):
     uri = (f"{API}/data/wow/search/item?namespace=static-forever-eu&locale=fr_FR&orderby=id&_pageSize=1000&name.fr_FR="
            + urllib.parse.quote(name))
@@ -135,6 +148,32 @@ def main():
         qty[i] = qty.get(i, 0) + int(a.get("quantity") or 1)
         nauc[i] = nauc.get(i, 0) + 1
     print(f"HV {ah} : {len(mn)} objets en vente.")
+
+    # Patrons de recettes : objets non empilables, absents du flux « commodities » ; ils sont dans les annonces ordinaires de la même HV.
+    # On ne garde que les patrons des métiers (ids-metiers.json) : le reste (équipement, etc.) ne sert pas à l'addon.
+    try:
+        rid = recipe_item_ids()
+        body2 = http(f"{API}/data/wow/ruleset/1/auctions/{ah}?namespace=dynamic-forever-eu&locale=fr_FR",
+                     {"Authorization": "Bearer " + tok}, timeout=300)
+        n_rec = 0
+        for a in json.loads(body2).get("auctions", []):
+            i = int(a["item"]["id"])
+            if i not in rid:
+                continue
+            q = int(a.get("quantity") or 1)
+            bo = int(a.get("buyout") or 0)
+            qty[i] = qty.get(i, 0) + q                   # quantité / annonces : comptées même sans prix d'achat immédiat
+            nauc[i] = nauc.get(i, 0) + 1
+            if bo <= 0:
+                continue                                 # enchère sans prix d'achat immédiat : pas de prix fiable
+            u = bo // q
+            if i not in mn:
+                n_rec += 1
+            if i not in mn or u < mn[i]:
+                mn[i] = u
+        print(f"Patrons de recettes : {n_rec} objets avec un prix d'achat immédiat.")
+    except Exception as e:                               # un échec ici ne doit pas empêcher le relevé des commodities
+        print("Patrons de recettes ignorés :", e, file=sys.stderr)
 
     # Identifiants : fichiers du repo + recherche par nom des objets inconnus (insensible aux accents)
     ids_path, miss_path = os.path.join(DATA, "ids.json"), os.path.join(DATA, "ids-introuvables.json")
