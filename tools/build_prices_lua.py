@@ -7,7 +7,7 @@ Calculs identiques à src/app.js : weekProfile (semaines complètes mercredi -> 
 médiane 30 j (age < 30 jours depuis la dernière date), prix du jour. Prix en cuivre (entiers).
 
 Format : GringottsPrices = {v=1, t=<timestamp>, ah=<HV>, d0="AAAA-MM-JJ" (date de s[1]), items={[clé normalisée]={n=nom, id=, p=prix, m=médiane 30 j,
-h=jours d'historique, w=semaines complètes, f={7 écarts relatifs, index 1 = dimanche}, s={série quotidienne, 0 = inconnu}}}}
+h=jours d'historique, w=semaines complètes, f={7 écarts relatifs, index 1 = dimanche}, s={série quotidienne, 0 = inconnu}, q={quantité en vente par jour sur les 28 derniers jours, 0 = inconnu ; absent si jamais relevée}}}}
 """
 import json, os, re, statistics, sys, unicodedata
 from datetime import date, datetime, timedelta
@@ -15,6 +15,8 @@ from datetime import date, datetime, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SERIES_DAYS = 56
+QTY_DAYS = 28                  # série de quantités en vente (jours)
+QTY = {}                       # chemin du relevé -> {nom: quantité en vente} (rempli par parse_lines)
 
 
 def norm(s):
@@ -33,6 +35,8 @@ def parse_lines(path):
         p = l.split(";")
         if p[0] == "P" and len(p) > 2 and p[2].isdigit() and int(p[2]) > 0:
             prices[p[1]] = int(p[2])
+            if len(p) > 5 and p[5].isdigit():
+                QTY.setdefault(path, {})[p[1]] = int(p[5])
     return head, prices
 
 
@@ -71,6 +75,7 @@ def build(root_data=DATA, seed_path=None, with_seed=False):
             ids.update({k: int(v) for k, v in json.load(open(p, encoding="utf-8")).items()})
     # Séries par date : classeur d'abord (en or -> cuivre), relevés du bot ensuite (le plus récent l'emporte)
     by_date = {}
+    qty_date = {}                                     # date -> {clé: quantité en vente} (dernier relevé du jour)
     names = {}
     for i, d in enumerate(seed.get("dates", [])):
         for n, arr in seed.get("hist", {}).items():
@@ -83,11 +88,15 @@ def build(root_data=DATA, seed_path=None, with_seed=False):
         m = re.fullmatch(r"pp-(\d{4}-\d{2}-\d{2})\.json", fn)
         if not m:
             continue
-        head, pr = parse_lines(os.path.join(root_data, fn))
+        fpath = os.path.join(root_data, fn)
+        head, pr = parse_lines(fpath)
         by_date.setdefault(m.group(1), {}).update({norm(n): c for n, c in pr.items()})
+        qty_date.setdefault(m.group(1), {}).update({norm(n): v for n, v in QTY.get(fpath, {}).items()})
         names.update({norm(n): n for n in pr})
         head_last = max(head_last, int(head[1]) if len(head) > 1 and head[1].isdigit() else 0)
-    head, cur = parse_lines(os.path.join(root_data, "api-public.json"))
+    cur_path = os.path.join(root_data, "api-public.json")
+    head, cur = parse_lines(cur_path)
+    cur_q = {norm(n): v for n, v in QTY.get(cur_path, {}).items()}
     t = int(head[1]); ah = head[2]
     cur_n = {norm(n): c for n, c in cur.items()}
     names.update({norm(n): n for n in cur})
@@ -108,8 +117,13 @@ def build(root_data=DATA, seed_path=None, with_seed=False):
         med = median(recent)
         w, prof = week_profile(h, dows)
         s = [v or 0 for v in h[-SERIES_DAYS:]]
+        qs = [qty_date.get(d, {}).get(k, 0) for d in iso[-QTY_DAYS:]]
+        if iso and k in cur_q:
+            qs[-1] = cur_q[k]
         items[k] = {"n": names.get(k, k), "id": ids_n.get(k, 0), "p": cur_n.get(k, 0), "m": int(round(med)) if med else 0,
                     "h": sum(1 for v in h if v), "w": w, "f": prof, "s": s}
+        if any(qs):
+            items[k]["q"] = qs
     d0 = iso[-1 if len(iso) < SERIES_DAYS else -SERIES_DAYS]
     if len(iso) >= SERIES_DAYS:
         d0 = iso[-SERIES_DAYS]
@@ -126,7 +140,7 @@ def to_lua(o):
            f' v=1, t={o["t"]}, ah={q(str(o["ah"]))}, d0={q(o["d0"])}, last={q(o["last"])},', ' items={']
     for k, it in o["items"].items():
         f = "nil" if not it["f"] else "{" + ",".join(f"{x:.4f}" for x in it["f"]) + "}"
-        out.append(f'  [{q(k)}]={{n={q(it["n"])},id={it["id"]},p={it["p"]},m={it["m"]},h={it["h"]},w={it["w"]},f={f},s={{{",".join(map(str, it["s"]))}}}}},')
+        out.append(f'  [{q(k)}]={{n={q(it["n"])},id={it["id"]},p={it["p"]},m={it["m"]},h={it["h"]},w={it["w"]},f={f},s={{{",".join(map(str, it["s"]))}}}' + (f',q={{{",".join(map(str, it["q"]))}}}' if it.get("q") else "") + '},')
     out += [" },", "}", ""]
     return "\n".join(out)
 
